@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.upstream-cache/
+apps/web/public/wasm/*.wasm
+apps/web/public/wasm/*.data
+apps/web/public/wasm/pebl2.js
+*.log
+.DS_Store
+.env.local
+coverage/
+.wrangler/

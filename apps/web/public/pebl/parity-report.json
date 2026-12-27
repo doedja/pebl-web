@@ -1,0 +1,2683 @@
+{
+  "generatedAt": "2026-12-27T12:36:54.440Z",
+  "upstreamCommit": "eb22a0725d765a0597a4905920ad3c603b1c9ae8",
+  "summary": {
+    "total": 288,
+    "implemented": 267,
+    "stubbed": 0,
+    "unsupported": 21,
+    "missing": 0,
+    "webCapableTotal": 267,
+    "webParityPercent": 100,
+    "registeredPercent": 100,
+    "implementedPercent": 92.7,
+    "coveragePercent": 92.7
+  },
+  "byNamespace": {
+    "PEBLMath": {
+      "total": 39,
+      "implemented": 39,
+      "stubbed": 0,
+      "unsupported": 0,
+      "missing": 0
+    },
+    "PEBLStream": {
+      "total": 44,
+      "implemented": 33,
+      "stubbed": 0,
+      "unsupported": 11,
+      "missing": 0
+    },
+    "PEBLStream (Ports)": {
+      "total": 7,
+      "implemented": 3,
+      "stubbed": 0,
+      "unsupported": 4,
+      "missing": 0
+    },
+    "PEBLObjects": {
+      "total": 67,
+      "implemented": 64,
+      "stubbed": 0,
+      "unsupported": 3,
+      "missing": 0
+    },
+    "PEBLEnvironment": {
+      "total": 88,
+      "implemented": 85,
+      "stubbed": 0,
+      "unsupported": 3,
+      "missing": 0
+    },
+    "PEBLList": {
+      "total": 30,
+      "implemented": 30,
+      "stubbed": 0,
+      "unsupported": 0,
+      "missing": 0
+    },
+    "PEBLString": {
+      "total": 13,
+      "implemented": 13,
+      "stubbed": 0,
+      "unsupported": 0,
+      "missing": 0
+    }
+  },
+  "entries": [
+    {
+      "namespace": "PEBLMath",
+      "name": "LOG10",
+      "cppFn": "Log10",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "LOG2",
+      "cppFn": "Log2",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "LN",
+      "cppFn": "Ln",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "LOGN",
+      "cppFn": "LogN",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "EXP",
+      "cppFn": "Exp",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "POW",
+      "cppFn": "Pow",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "SQRT",
+      "cppFn": "Sqrt",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "NTHROOT",
+      "cppFn": "NthRoot",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "TAN",
+      "cppFn": "Tan",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "SIN",
+      "cppFn": "Sin",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "COS",
+      "cppFn": "Cos",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "ATAN",
+      "cppFn": "ATan",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "ASIN",
+      "cppFn": "ASin",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "ACOS",
+      "cppFn": "ACos",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "DEGTORAD",
+      "cppFn": "DegToRad",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RADTODEG",
+      "cppFn": "RadToDeg",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "ROUND",
+      "cppFn": "Round",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "FLOOR",
+      "cppFn": "Floor",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "CEILING",
+      "cppFn": "Ceiling",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "ABSFLOOR",
+      "cppFn": "AbsFloor",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "MOD",
+      "cppFn": "Mod",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "DIV",
+      "cppFn": "Div",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "TOINTEGER",
+      "cppFn": "ToInt",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "TOFLOAT",
+      "cppFn": "ToFloat",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "TONUMBER",
+      "cppFn": "ToNumber",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "TOSTRING",
+      "cppFn": "ToString",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "SIGN",
+      "cppFn": "Sign",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "ABS",
+      "cppFn": "Abs",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMIZETIMER",
+      "cppFn": "RandomizeTimer",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "SEEDRNG",
+      "cppFn": "SeedRNG",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOM",
+      "cppFn": "Random",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMDISCRETE",
+      "cppFn": "RandomDiscrete",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMUNIFORM",
+      "cppFn": "RandomUniform",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMNORMAL",
+      "cppFn": "RandomNormal",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMEXPONENTIAL",
+      "cppFn": "RandomExponential",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMLOGISTIC",
+      "cppFn": "RandomLogistic",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMLOGNORMAL",
+      "cppFn": "RandomLogNormal",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMBINOMIAL",
+      "cppFn": "RandomBinomial",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLMath",
+      "name": "RANDOMBERNOULLI",
+      "cppFn": "RandomBernoulli",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Math & RNG"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "PRINT",
+      "cppFn": "Print",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "PRINT_",
+      "cppFn": "Print_",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FORMAT",
+      "cppFn": "Format",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEOPENREAD",
+      "cppFn": "FileOpenRead",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEOPENWRITE",
+      "cppFn": "FileOpenWrite",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEOPENOVERWRITE",
+      "cppFn": "FileOpenOverwrite",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEOPENAPPEND",
+      "cppFn": "FileOpenAppend",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILECLOSE",
+      "cppFn": "FileClose",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEPRINT",
+      "cppFn": "FilePrint",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEPRINT_",
+      "cppFn": "FilePrint_",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEREADCHARACTER",
+      "cppFn": "FileReadCharacter",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEREADWORD",
+      "cppFn": "FileReadWord",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEREADLINE",
+      "cppFn": "FileReadLine",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEREADLIST",
+      "cppFn": "FileReadList",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEREADTABLE",
+      "cppFn": "FileReadTable",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "FILEREADTEXT",
+      "cppFn": "FileReadText",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "ENDOFLINE",
+      "cppFn": "EndOfLine",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "ENDOFFILE",
+      "cppFn": "EndOfFile",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "APPENDFILE",
+      "cppFn": "AppendFile",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "COPYFILE",
+      "cppFn": "CopyFile",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "CONNECTTOIP",
+      "cppFn": "ConnectToIP",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Raw TCP sockets unavailable in browser sandbox (use HTTP fetch)."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "CONNECTTOHOST",
+      "cppFn": "ConnectToHost",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Raw TCP sockets unavailable in browser sandbox (use HTTP fetch)."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "SETNETWORKPORT",
+      "cppFn": "SetNetworkPort",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Raw TCP ports unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "CHECKFORNETWORKCONNECTION",
+      "cppFn": "CheckForNetworkConnection",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Raw TCP sockets unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "OPENNETWORKLISTENER",
+      "cppFn": "OpenNetworkListener",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Inbound TCP listeners unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "ACCEPTNETWORKCONNECTION",
+      "cppFn": "AcceptNetworkConnection",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Inbound TCP listeners unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "WAITFORNETWORKCONNECTION",
+      "cppFn": "WaitForNetworkConnection",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Inbound TCP listeners unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "CLOSENETWORKCONNECTION",
+      "cppFn": "CloseNetworkConnection",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Raw TCP sockets unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "SENDDATA",
+      "cppFn": "SendData",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Raw TCP send unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "GETDATA",
+      "cppFn": "GetData",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Raw TCP receive unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "GETMYIPADDRESS",
+      "cppFn": "GetMyIPAddress",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Local IP lookup unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "GETHTTPFILE",
+      "cppFn": "GetHTTPFile",
+      "minArgs": 4,
+      "maxArgs": 4,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "GETHTTPTEXT",
+      "cppFn": "GetHTTPText",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "POSTHTTP",
+      "cppFn": "PostHTTP",
+      "minArgs": 5,
+      "maxArgs": 5,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "POSTHTTPFILE",
+      "cppFn": "PostHTTPFile",
+      "minArgs": 6,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "MD5SUM",
+      "cppFn": "MD5Sum",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "MD5FILE",
+      "cppFn": "MD5File",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "WRITEPNG",
+      "cppFn": "WritePNG",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "PARSEJSON",
+      "cppFn": "ParseJSON",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "CREATELSLOUTLET",
+      "cppFn": "CreateLSLOutlet",
+      "minArgs": 1,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "SENDLSLMARKER",
+      "cppFn": "SendLSLMarker",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "CLOSELSLOUTLET",
+      "cppFn": "CloseLSLOutlet",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "LSLHASCONSUMERS",
+      "cppFn": "LSLHasConsumers",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream",
+      "name": "LSLLOCALCLOCK",
+      "cppFn": "LSLLocalClock",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream (Ports)",
+      "name": "OPENPPORT",
+      "cppFn": "OpenPPort",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Legacy IEEE-1284 parallel port hardware unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream (Ports)",
+      "name": "SETPPORTSTATE",
+      "cppFn": "SetPPortState",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Legacy IEEE-1284 parallel port hardware unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream (Ports)",
+      "name": "GETPPORTSTATE",
+      "cppFn": "GetPPortState",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Legacy IEEE-1284 parallel port hardware unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream (Ports)",
+      "name": "SETPPORTMODE",
+      "cppFn": "SetPPortMode",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "I/O, Network & LSL",
+      "note": "Legacy IEEE-1284 parallel port hardware unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLStream (Ports)",
+      "name": "OPENCOMPORT",
+      "cppFn": "OpenComPort",
+      "minArgs": 2,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream (Ports)",
+      "name": "COMPORTSENDBYTE",
+      "cppFn": "ComPortSendByte",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLStream (Ports)",
+      "name": "COMPORTGETBYTE",
+      "cppFn": "ComPortGetByte",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "I/O, Network & LSL"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKEWINDOW",
+      "cppFn": "MakeWindow",
+      "minArgs": 0,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "RESIZEWINDOW",
+      "cppFn": "ResizeWindow",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKEIMAGE",
+      "cppFn": "MakeImage",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKETEXTBOX",
+      "cppFn": "MakeTextBox",
+      "minArgs": 4,
+      "maxArgs": 4,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKECANVAS",
+      "cppFn": "MakeCanvas",
+      "minArgs": 2,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKECOLOR",
+      "cppFn": "MakeColor",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKECOLORRGB",
+      "cppFn": "MakeColorRGB",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKEFONT",
+      "cppFn": "MakeFont",
+      "minArgs": 6,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKELABEL",
+      "cppFn": "MakeLabel",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MOVE",
+      "cppFn": "Move",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETSIZE",
+      "cppFn": "GetSize",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "ADDOBJECT",
+      "cppFn": "AddObject",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "REMOVEOBJECT",
+      "cppFn": "RemoveObject",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETPOINT",
+      "cppFn": "SetPoint",
+      "minArgs": 4,
+      "maxArgs": 4,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETPIXELCOLOR",
+      "cppFn": "GetPixelColor",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETCURSORPOSITION",
+      "cppFn": "SetCursorPosition",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETCURSORPOSITION",
+      "cppFn": "GetCursorPosition",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETPARENT",
+      "cppFn": "GetParent",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETEDITABLE",
+      "cppFn": "SetEditable",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETTEXT",
+      "cppFn": "SetText",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETTEXT",
+      "cppFn": "GetText",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETLINEBREAKS",
+      "cppFn": "GetLineBreaks",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETFONT",
+      "cppFn": "SetFont",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SHOW",
+      "cppFn": "Show",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "PRINTPROPERTIES",
+      "cppFn": "PrintProperties",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETPROPERTYLIST",
+      "cppFn": "GetPropertyList",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETPROPERTY",
+      "cppFn": "SetProperty",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETPROPERTY",
+      "cppFn": "GetProperty",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "PROPERTYEXISTS",
+      "cppFn": "PropertyExists",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "HIDE",
+      "cppFn": "Hide",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "DRAW",
+      "cppFn": "Draw",
+      "minArgs": 0,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "DRAWFOR",
+      "cppFn": "DrawFor",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETPIXEL",
+      "cppFn": "SetPoint",
+      "minArgs": 4,
+      "maxArgs": 4,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "LOADSOUND",
+      "cppFn": "LoadSound",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "PLAYBACKGROUND",
+      "cppFn": "PlayBackground",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "PLAYFOREGROUND",
+      "cppFn": "PlayForeground",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "STOP",
+      "cppFn": "Stop",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETPANNING",
+      "cppFn": "SetPanning",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETPLAYREPEATS",
+      "cppFn": "SetPlayRepeats",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKESINEWAVE",
+      "cppFn": "MakeSineWave",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKESQUAREWAVE",
+      "cppFn": "MakeSquareWave",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKESAWTOOTHWAVE",
+      "cppFn": "MakeSawtoothWave",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKECHIRP",
+      "cppFn": "MakeChirp",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKEAUDIOINPUTBUFFER",
+      "cppFn": "MakeAudioInputBuffer",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SAVEAUDIOTOWAVEFILE",
+      "cppFn": "SaveAudioToWaveFile",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETVOCALRESPONSETIME",
+      "cppFn": "GetVocalResponseTime",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "RECORDTOBUFFER",
+      "cppFn": "RecordToBuffer",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "STARTAUDIOMONITOR",
+      "cppFn": "StartAudioMonitor",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "STOPAUDIOMONITOR",
+      "cppFn": "StopAudioMonitor",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETAUDIOSTATS",
+      "cppFn": "GetAudioStats",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "LINE",
+      "cppFn": "Line",
+      "minArgs": 5,
+      "maxArgs": 5,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "THICKLINE",
+      "cppFn": "ThickLine",
+      "minArgs": 6,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "RECTANGLE",
+      "cppFn": "Rectangle",
+      "minArgs": 6,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SQUARE",
+      "cppFn": "Square",
+      "minArgs": 5,
+      "maxArgs": 5,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "ELLIPSE",
+      "cppFn": "Ellipse",
+      "minArgs": 6,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "CIRCLE",
+      "cppFn": "Circle",
+      "minArgs": 5,
+      "maxArgs": 5,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "POLYGON",
+      "cppFn": "Polygon",
+      "minArgs": 6,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "BEZIER",
+      "cppFn": "Bezier",
+      "minArgs": 6,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "ROTOZOOM",
+      "cppFn": "RotoZoom",
+      "minArgs": 5,
+      "maxArgs": 5,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "LOADMOVIE",
+      "cppFn": "LoadMovie",
+      "minArgs": 4,
+      "maxArgs": 4,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "LOADAUDIOFILE",
+      "cppFn": "LoadAudioFile",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "STARTPLAYBACK",
+      "cppFn": "StartPlayback",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "PAUSEPLAYBACK",
+      "cppFn": "PausePlayback",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "MAKECUSTOMOBJECT",
+      "cppFn": "MakeCustomObject",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Graphics & Audio"
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "CONNECTEYETRACKER",
+      "cppFn": "ConnectEyeTracker",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "unsupported",
+      "category": "Graphics & Audio",
+      "note": "Proprietary native eye-tracker C SDK unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "GETEYEOBJECT",
+      "cppFn": "GetEyeObject",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "Graphics & Audio",
+      "note": "Proprietary native eye-tracker C SDK unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLObjects",
+      "name": "SETEYETRACKERHANDLER",
+      "cppFn": "SetEyeTrackerHandler",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "Graphics & Audio",
+      "note": "Proprietary native eye-tracker C SDK unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETTIME",
+      "cppFn": "GetTime",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETTIMEHP",
+      "cppFn": "GetTimeHP",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETTIMEOFDAY",
+      "cppFn": "GetTimeOfDay",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAIT",
+      "cppFn": "Wait",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETOBJECTTIME",
+      "cppFn": "GetObjectTime",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "SHOWCURSOR",
+      "cppFn": "ShowCursor",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "SETMOUSECURSORPOSITION",
+      "cppFn": "SetCursorPosition",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETMOUSECURSORPOSITION",
+      "cppFn": "GetCursorPosition",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISKEYDOWN",
+      "cppFn": "IsKeyDown",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISKEYUP",
+      "cppFn": "IsKeyUp",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISANYKEYDOWN",
+      "cppFn": "IsAnyKeyDown",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORKEYDOWN",
+      "cppFn": "WaitForKeyDown",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORANYKEYDOWN",
+      "cppFn": "WaitForAnyKeyDown",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORKEYUP",
+      "cppFn": "WaitForKeyUp",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORKEYPRESS",
+      "cppFn": "WaitForKeyPress",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORANYKEYPRESS",
+      "cppFn": "WaitForAnyKeyPress",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORKEYRELEASE",
+      "cppFn": "WaitForKeyRelease",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORLISTKEYPRESS",
+      "cppFn": "WaitForListKeyPress",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORALLKEYSUP",
+      "cppFn": "WaitForAllKeysUp",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORANYKEYDOWNWITHTIMEOUT",
+      "cppFn": "WaitForAnyKeyDownWithTimeout",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORANYKEYPRESSWITHTIMEOUT",
+      "cppFn": "WaitForAnyKeyPressWithTimeout",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORKEYLISTDOWN",
+      "cppFn": "WaitForKeyListDown",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORLISTKEYPRESSWITHTIMEOUT",
+      "cppFn": "WaitForListKeyPressWithTimeout",
+      "minArgs": 2,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORMOUSEBUTTON",
+      "cppFn": "WaitForMouseButton",
+      "minArgs": 0,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "WAITFORMOUSEBUTTONWITHTIMEOUT",
+      "cppFn": "WaitForMouseButtonWithTimeout",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETMOUSESTATE",
+      "cppFn": "GetMouseState",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETNUMJOYSTICKS",
+      "cppFn": "GetNumJoysticks",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "OPENJOYSTICK",
+      "cppFn": "GetJoystick",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETNUMJOYSTICKAXES",
+      "cppFn": "GetNumJoystickAxes",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETNUMJOYSTICKBALLS",
+      "cppFn": "GetNumJoystickBalls",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETNUMJOYSTICKBUTTONS",
+      "cppFn": "GetNumJoystickButtons",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETNUMJOYSTICKHATS",
+      "cppFn": "GetNumJoystickHats",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETJOYSTICKBUTTONSTATE",
+      "cppFn": "GetJoystickButtonState",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETJOYSTICKAXISSTATE",
+      "cppFn": "GetJoystickAxisState",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETJOYSTICKHATSTATE",
+      "cppFn": "GetJoystickHatState",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETJOYSTICKBALLSTATE",
+      "cppFn": "GetJoystickBallState",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "CLEAREVENTLOOP",
+      "cppFn": "ClearEventLoop",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "CALLFUNCTION",
+      "cppFn": "CallFunction",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETINPUT",
+      "cppFn": "GetInput0",
+      "minArgs": 2,
+      "maxArgs": 4,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETTEXTBOXCURSORFROMCLICK",
+      "cppFn": "GetTextBoxCursorFromClick",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "REGISTEREVENT",
+      "cppFn": "RegisterEvent",
+      "minArgs": 5,
+      "maxArgs": 6,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "STARTEVENTLOOP",
+      "cppFn": "StartEventLoop",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "SIGNALFATALERROR",
+      "cppFn": "SignalFatalError",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "EXITQUIETLY",
+      "cppFn": "ExitQuietly",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "TRANSLATEKEYCODE",
+      "cppFn": "TranslateKeyCode",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "TRANSLATESTRING",
+      "cppFn": "TranslateString",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "TIMESTAMP",
+      "cppFn": "TimeStamp",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETCURRENTSCREENRESOLUTION",
+      "cppFn": "GetCurrentScreenResolution",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETVIDEOMODES",
+      "cppFn": "GetVideoModes",
+      "minArgs": 0,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETDRIVERS",
+      "cppFn": "GetDrivers",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETPEBLVERSION",
+      "cppFn": "GetPEBLVersion",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETSYSTEMTYPE",
+      "cppFn": "GetSystemType",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "LAUNCHFILE",
+      "cppFn": "LaunchFile",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "SYSTEMCALL",
+      "cppFn": "SystemCall",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "Timing, Input & System",
+      "note": "OS shell execution unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "SYSTEMCALLUPDATE",
+      "cppFn": "SystemCallUpdate",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "unsupported",
+      "category": "Timing, Input & System",
+      "note": "OS shell execution unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "CHECKPROCESSSTATUS",
+      "cppFn": "CheckProcessStatus",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "unsupported",
+      "category": "Timing, Input & System",
+      "note": "OS process inspection unavailable in browser sandbox."
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "COPYTOCLIPBOARD",
+      "cppFn": "CopyToClipboard",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "COPYFROMCLIPBOARD",
+      "cppFn": "CopyFromClipboard",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "VARIABLEEXISTS",
+      "cppFn": "VariableExists",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETEXECUTABLENAME",
+      "cppFn": "GetExecutableName",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISDIRECTORY",
+      "cppFn": "IsDirectory",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "FILEEXISTS",
+      "cppFn": "FileExists",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETDIRECTORYLISTING",
+      "cppFn": "GetDirectoryListing",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "MAKEDIRECTORY",
+      "cppFn": "MakeDirectory",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETHOMEDIRECTORY",
+      "cppFn": "GetHomeDirectory",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "GETWORKINGDIRECTORY",
+      "cppFn": "GetWorkingDirectory",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "SETWORKINGDIRECTORY",
+      "cppFn": "SetWorkingDirectory",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "DELETEFILE",
+      "cppFn": "DeleteFile",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISTEXT",
+      "cppFn": "IsText",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISNUMBER",
+      "cppFn": "IsNumber",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISINTEGER",
+      "cppFn": "IsInteger",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISFLOAT",
+      "cppFn": "IsFloat",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISSTRING",
+      "cppFn": "IsString",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISLIST",
+      "cppFn": "IsList",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISTEXTBOX",
+      "cppFn": "IsTextBox",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISCANVAS",
+      "cppFn": "IsCanvas",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISIMAGE",
+      "cppFn": "IsImage",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISLABEL",
+      "cppFn": "IsLabel",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISAUDIOOUT",
+      "cppFn": "IsAudioOut",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISFONT",
+      "cppFn": "IsFont",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISCOLOR",
+      "cppFn": "IsColor",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISFILESTREAM",
+      "cppFn": "IsFileStream",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISWIDGET",
+      "cppFn": "IsWidget",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISWINDOW",
+      "cppFn": "IsWindow",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISSHAPE",
+      "cppFn": "IsShape",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISCUSTOMOBJECT",
+      "cppFn": "IsCustomObject",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "ISPEBLOBJECT",
+      "cppFn": "IsPEBLObject",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLEnvironment",
+      "name": "PLAYMOVIE",
+      "cppFn": "PlayMovie",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Timing, Input & System"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "SHUFFLE",
+      "cppFn": "Shuffle",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "REPEAT",
+      "cppFn": "Repeat",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "REPEATLIST",
+      "cppFn": "RepeatList",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "SEQUENCE",
+      "cppFn": "Sequence",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "DESIGNFULLCOUNTERBALANCE",
+      "cppFn": "DesignFullCounterbalance",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "CROSSFACTORWITHOUTDUPLICATES",
+      "cppFn": "CrossFactorWithoutDuplicates",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "ROTATE",
+      "cppFn": "Rotate",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "LENGTH",
+      "cppFn": "Length",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "FIRST",
+      "cppFn": "First",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "SECOND",
+      "cppFn": "Second",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "THIRD",
+      "cppFn": "Third",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "FOURTH",
+      "cppFn": "Fourth",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "FIFTH",
+      "cppFn": "Fifth",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "MERGE",
+      "cppFn": "Merge",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "LIST",
+      "cppFn": "List",
+      "minArgs": 1,
+      "maxArgs": 1000,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "APPEND",
+      "cppFn": "Append",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "PUSHONEND",
+      "cppFn": "PushOnEnd",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "SETELEMENT",
+      "cppFn": "SetElement",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "SORT",
+      "cppFn": "Sort",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "SORTBY",
+      "cppFn": "SortBy",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "NTH",
+      "cppFn": "Nth",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "LAST",
+      "cppFn": "Last",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "ISMEMBER",
+      "cppFn": "IsMember",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "REMOVEDUPLICATES",
+      "cppFn": "RemoveDuplicates",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "MAKEMAP",
+      "cppFn": "MakeMap",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "TRANSPOSE",
+      "cppFn": "Transpose",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "SUBLIST",
+      "cppFn": "SubList",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "REMOVE",
+      "cppFn": "Remove",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "LISTTOSTRING",
+      "cppFn": "ListToString",
+      "minArgs": 1,
+      "maxArgs": 4,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLList",
+      "name": "MODLIST",
+      "cppFn": "ModList",
+      "minArgs": 1,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Lists"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "UPPERCASE",
+      "cppFn": "Uppercase",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "LOWERCASE",
+      "cppFn": "Lowercase",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "TOASCII",
+      "cppFn": "ToASCII",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "STRINGLENGTH",
+      "cppFn": "StringLength",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "SUBSTRING",
+      "cppFn": "SubString",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "FINDINSTRING",
+      "cppFn": "FindInString",
+      "minArgs": 3,
+      "maxArgs": 3,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "SPLITSTRING",
+      "cppFn": "SplitString",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "REGEXMATCH",
+      "cppFn": "RegexMatch",
+      "minArgs": 2,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "DETECTTEXTSCRIPT",
+      "cppFn": "DetectTextScript",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "ISRTL",
+      "cppFn": "IsRTL",
+      "minArgs": 1,
+      "maxArgs": 1,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "GETFONTFORTEXT",
+      "cppFn": "GetFontForText",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "GETSYSTEMLOCALE",
+      "cppFn": "GetSystemLocale",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    },
+    {
+      "namespace": "PEBLString",
+      "name": "ISSYSTEMLOCALERTL",
+      "cppFn": "IsSystemLocaleRTL",
+      "minArgs": 0,
+      "maxArgs": 0,
+      "status": "implemented",
+      "category": "Strings & i18n"
+    }
+  ],
+  "extras": []
+}

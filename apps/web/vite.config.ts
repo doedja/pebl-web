@@ -1,0 +1,19 @@
+import { defineConfig } from 'vite';
+import tailwindcss from '@tailwindcss/vite';
+
+export default defineConfig({
+  plugins: [tailwindcss()],
+  esbuild: {
+    jsx: 'automatic',
+  },
+  server: {
+    port: 5173,
+    strictPort: false,
+  },
+  build: {
+    target: 'es2022',
+    outDir: 'dist',
+    sourcemap: true,
+    chunkSizeWarningLimit: 900,
+  },
+});

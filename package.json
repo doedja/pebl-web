@@ -1,0 +1,24 @@
+{
+  "name": "pebl-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Web-native TypeScript port of PEBL (Psychology Experiment Building Language) 2.4 with automated upstream sync and modern scientific workbench UI.",
+  "license": "GPL-2.0-only",
+  "packageManager": "pnpm@11.11.0",
+  "scripts": {
+    "dev": "pnpm --filter @pebl-web/web dev",
+    "build": "pnpm -r build",
+    "deploy": "pnpm --filter @pebl-web/web build && wrangler deploy",
+    "typecheck": "pnpm -r typecheck",
+    "test": "node --import ./scripts/ts-loader.mjs --test packages/*/src/__tests__/*.test.ts apps/web/src/__tests__/*.test.ts apps/web/tests/*.test.ts",
+    "test:watch": "node --import ./scripts/ts-loader.mjs --test --watch packages/*/src/__tests__/*.test.ts apps/web/src/__tests__/*.test.ts apps/web/tests/*.test.ts",
+    "sync:upstream": "node --import ./scripts/ts-loader.mjs packages/upstream-sync/src/cli-sync.ts",
+    "check:parity": "node --import ./scripts/ts-loader.mjs packages/upstream-sync/src/cli-parity.ts",
+    "build:wasm": "node --import ./scripts/ts-loader.mjs packages/wasm-bridge/scripts/build-upstream-wasm.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

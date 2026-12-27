@@ -1,0 +1,16 @@
+{
+  "repo": "https://github.com/stmueller/pebl",
+  "branch": "main",
+  "commitSha": "eb22a0725d765a0597a4905920ad3c603b1c9ae8",
+  "commitDate": "2026-05-02T06:14:56-04:00",
+  "peblVersion": "2.4",
+  "syncedAt": "2026-12-27T12:36:53.921Z",
+  "counts": {
+    "batteryTasks": 130,
+    "coreTasks": 39,
+    "peblLibFiles": 17,
+    "mediaFiles": 156,
+    "rgbColors": 657,
+    "upstreamBuiltins": 288
+  }
+}

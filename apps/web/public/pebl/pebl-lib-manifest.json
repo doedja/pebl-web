@@ -1,0 +1,403 @@
+{
+  "generatedAt": "2026-12-27T12:36:53.282Z",
+  "upstreamCommit": "eb22a0725d765a0597a4905920ad3c603b1c9ae8",
+  "autoload": [
+    "Utility.pbl",
+    "Design.pbl",
+    "Graphics.pbl",
+    "Math.pbl",
+    "UI.pbl",
+    "Layout.pbl",
+    "HTML.pbl",
+    "Transfer.pbl"
+  ],
+  "allFiles": [
+    "Debug.pbl",
+    "Design.pbl",
+    "EM.pbl",
+    "Graphics.pbl",
+    "HTML.pbl",
+    "Layout.pbl",
+    "Math.pbl",
+    "Taguchi.pbl",
+    "Transfer.pbl",
+    "UI.pbl",
+    "Utility.pbl",
+    "combinedatafiles.pbl",
+    "converttranslations.pbl",
+    "customlauncher.pbl",
+    "expbuilder.pbl",
+    "followdebug.pbl",
+    "translatetest.pbl"
+  ],
+  "settingsFiles": [
+    "media/settings/default-layout.json",
+    "media/settings/response-modes.json",
+    "media/settings/response-modes/README.md",
+    "media/settings/response-modes/response-modes-ar.json",
+    "media/settings/response-modes/response-modes-cs.json",
+    "media/settings/response-modes/response-modes-da.json",
+    "media/settings/response-modes/response-modes-de.json",
+    "media/settings/response-modes/response-modes-es.json",
+    "media/settings/response-modes/response-modes-fi.json",
+    "media/settings/response-modes/response-modes-fr.json",
+    "media/settings/response-modes/response-modes-he.json",
+    "media/settings/response-modes/response-modes-hr.json",
+    "media/settings/response-modes/response-modes-hu.json",
+    "media/settings/response-modes/response-modes-it.json",
+    "media/settings/response-modes/response-modes-ja.json",
+    "media/settings/response-modes/response-modes-ko.json",
+    "media/settings/response-modes/response-modes-nl.json",
+    "media/settings/response-modes/response-modes-no.json",
+    "media/settings/response-modes/response-modes-pl.json",
+    "media/settings/response-modes/response-modes-pt.json",
+    "media/settings/response-modes/response-modes-ro.json",
+    "media/settings/response-modes/response-modes-ru.json",
+    "media/settings/response-modes/response-modes-sv.json",
+    "media/settings/response-modes/response-modes-tr.json",
+    "media/settings/response-modes/response-modes-uk.json",
+    "media/settings/response-modes/response-modes-zh.json"
+  ],
+  "sharedMediaFiles": [
+    {
+      "path": "media/images/buttonmiddle.png",
+      "basename": "buttonmiddle.png",
+      "url": "/pebl/media/images/buttonmiddle.png"
+    },
+    {
+      "path": "media/images/buttonsideL.png",
+      "basename": "buttonsideL.png",
+      "url": "/pebl/media/images/buttonsideL.png"
+    },
+    {
+      "path": "media/images/buttonsideR.png",
+      "basename": "buttonsideR.png",
+      "url": "/pebl/media/images/buttonsideR.png"
+    },
+    {
+      "path": "media/images/down.png",
+      "basename": "down.png",
+      "url": "/pebl/media/images/down.png"
+    },
+    {
+      "path": "media/images/frowney-big.png",
+      "basename": "frowney-big.png",
+      "url": "/pebl/media/images/frowney-big.png"
+    },
+    {
+      "path": "media/images/frowney-small.png",
+      "basename": "frowney-small.png",
+      "url": "/pebl/media/images/frowney-small.png"
+    },
+    {
+      "path": "media/images/launcher-bg.jpg",
+      "basename": "launcher-bg.jpg",
+      "url": "/pebl/media/images/launcher-bg.jpg"
+    },
+    {
+      "path": "media/images/pebl.bmp",
+      "basename": "pebl.bmp",
+      "url": "/pebl/media/images/pebl.bmp"
+    },
+    {
+      "path": "media/images/pebl.png",
+      "basename": "pebl.png",
+      "url": "/pebl/media/images/pebl.png"
+    },
+    {
+      "path": "media/images/pebl2.png",
+      "basename": "pebl2.png",
+      "url": "/pebl/media/images/pebl2.png"
+    },
+    {
+      "path": "media/images/pebl2.xcf",
+      "basename": "pebl2.xcf",
+      "url": "/pebl/media/images/pebl2.xcf"
+    },
+    {
+      "path": "media/images/plus-sm.png",
+      "basename": "plus-sm.png",
+      "url": "/pebl/media/images/plus-sm.png"
+    },
+    {
+      "path": "media/images/plus.png",
+      "basename": "plus.png",
+      "url": "/pebl/media/images/plus.png"
+    },
+    {
+      "path": "media/images/plus.svg",
+      "basename": "plus.svg",
+      "url": "/pebl/media/images/plus.svg"
+    },
+    {
+      "path": "media/images/pull.png",
+      "basename": "pull.png",
+      "url": "/pebl/media/images/pull.png"
+    },
+    {
+      "path": "media/images/smiley-big.png",
+      "basename": "smiley-big.png",
+      "url": "/pebl/media/images/smiley-big.png"
+    },
+    {
+      "path": "media/images/smiley-small.png",
+      "basename": "smiley-small.png",
+      "url": "/pebl/media/images/smiley-small.png"
+    },
+    {
+      "path": "media/images/thumb.png",
+      "basename": "thumb.png",
+      "url": "/pebl/media/images/thumb.png"
+    },
+    {
+      "path": "media/images/up.png",
+      "basename": "up.png",
+      "url": "/pebl/media/images/up.png"
+    },
+    {
+      "path": "media/images/x-sm.png",
+      "basename": "x-sm.png",
+      "url": "/pebl/media/images/x-sm.png"
+    },
+    {
+      "path": "media/images/x.png",
+      "basename": "x.png",
+      "url": "/pebl/media/images/x.png"
+    },
+    {
+      "path": "media/images/x.svg",
+      "basename": "x.svg",
+      "url": "/pebl/media/images/x.svg"
+    },
+    {
+      "path": "media/sounds/0.ogg",
+      "basename": "0.ogg",
+      "url": "/pebl/media/sounds/0.ogg"
+    },
+    {
+      "path": "media/sounds/1.ogg",
+      "basename": "1.ogg",
+      "url": "/pebl/media/sounds/1.ogg"
+    },
+    {
+      "path": "media/sounds/2.ogg",
+      "basename": "2.ogg",
+      "url": "/pebl/media/sounds/2.ogg"
+    },
+    {
+      "path": "media/sounds/3.ogg",
+      "basename": "3.ogg",
+      "url": "/pebl/media/sounds/3.ogg"
+    },
+    {
+      "path": "media/sounds/4.ogg",
+      "basename": "4.ogg",
+      "url": "/pebl/media/sounds/4.ogg"
+    },
+    {
+      "path": "media/sounds/400hz.ogg",
+      "basename": "400hz.ogg",
+      "url": "/pebl/media/sounds/400hz.ogg"
+    },
+    {
+      "path": "media/sounds/5.ogg",
+      "basename": "5.ogg",
+      "url": "/pebl/media/sounds/5.ogg"
+    },
+    {
+      "path": "media/sounds/6.ogg",
+      "basename": "6.ogg",
+      "url": "/pebl/media/sounds/6.ogg"
+    },
+    {
+      "path": "media/sounds/7.ogg",
+      "basename": "7.ogg",
+      "url": "/pebl/media/sounds/7.ogg"
+    },
+    {
+      "path": "media/sounds/8.ogg",
+      "basename": "8.ogg",
+      "url": "/pebl/media/sounds/8.ogg"
+    },
+    {
+      "path": "media/sounds/800hz.ogg",
+      "basename": "800hz.ogg",
+      "url": "/pebl/media/sounds/800hz.ogg"
+    },
+    {
+      "path": "media/sounds/9.ogg",
+      "basename": "9.ogg",
+      "url": "/pebl/media/sounds/9.ogg"
+    },
+    {
+      "path": "media/sounds/beep.ogg",
+      "basename": "beep.ogg",
+      "url": "/pebl/media/sounds/beep.ogg"
+    },
+    {
+      "path": "media/sounds/boo.ogg",
+      "basename": "boo.ogg",
+      "url": "/pebl/media/sounds/boo.ogg"
+    },
+    {
+      "path": "media/sounds/buzz500ms.ogg",
+      "basename": "buzz500ms.ogg",
+      "url": "/pebl/media/sounds/buzz500ms.ogg"
+    },
+    {
+      "path": "media/sounds/C.ogg",
+      "basename": "C.ogg",
+      "url": "/pebl/media/sounds/C.ogg"
+    },
+    {
+      "path": "media/sounds/cheer.ogg",
+      "basename": "cheer.ogg",
+      "url": "/pebl/media/sounds/cheer.ogg"
+    },
+    {
+      "path": "media/sounds/chirp1.ogg",
+      "basename": "chirp1.ogg",
+      "url": "/pebl/media/sounds/chirp1.ogg"
+    },
+    {
+      "path": "media/sounds/correct.ogg",
+      "basename": "correct.ogg",
+      "url": "/pebl/media/sounds/correct.ogg"
+    },
+    {
+      "path": "media/sounds/ffft.ogg",
+      "basename": "ffft.ogg",
+      "url": "/pebl/media/sounds/ffft.ogg"
+    },
+    {
+      "path": "media/sounds/H.ogg",
+      "basename": "H.ogg",
+      "url": "/pebl/media/sounds/H.ogg"
+    },
+    {
+      "path": "media/sounds/incorrect.ogg",
+      "basename": "incorrect.ogg",
+      "url": "/pebl/media/sounds/incorrect.ogg"
+    },
+    {
+      "path": "media/sounds/K.ogg",
+      "basename": "K.ogg",
+      "url": "/pebl/media/sounds/K.ogg"
+    },
+    {
+      "path": "media/sounds/kaching.ogg",
+      "basename": "kaching.ogg",
+      "url": "/pebl/media/sounds/kaching.ogg"
+    },
+    {
+      "path": "media/sounds/knock.ogg",
+      "basename": "knock.ogg",
+      "url": "/pebl/media/sounds/knock.ogg"
+    },
+    {
+      "path": "media/sounds/N.ogg",
+      "basename": "N.ogg",
+      "url": "/pebl/media/sounds/N.ogg"
+    },
+    {
+      "path": "media/sounds/P.ogg",
+      "basename": "P.ogg",
+      "url": "/pebl/media/sounds/P.ogg"
+    },
+    {
+      "path": "media/sounds/Q.ogg",
+      "basename": "Q.ogg",
+      "url": "/pebl/media/sounds/Q.ogg"
+    },
+    {
+      "path": "media/sounds/R.ogg",
+      "basename": "R.ogg",
+      "url": "/pebl/media/sounds/R.ogg"
+    },
+    {
+      "path": "media/sounds/ready.ogg",
+      "basename": "ready.ogg",
+      "url": "/pebl/media/sounds/ready.ogg"
+    },
+    {
+      "path": "media/sounds/tick.ogg",
+      "basename": "tick.ogg",
+      "url": "/pebl/media/sounds/tick.ogg"
+    },
+    {
+      "path": "media/sounds/W.ogg",
+      "basename": "W.ogg",
+      "url": "/pebl/media/sounds/W.ogg"
+    },
+    {
+      "path": "media/sounds/X.ogg",
+      "basename": "X.ogg",
+      "url": "/pebl/media/sounds/X.ogg"
+    },
+    {
+      "path": "media/sounds/Y.ogg",
+      "basename": "Y.ogg",
+      "url": "/pebl/media/sounds/Y.ogg"
+    },
+    {
+      "path": "media/text/Consonants.txt",
+      "basename": "Consonants.txt",
+      "url": "/pebl/media/text/Consonants.txt"
+    },
+    {
+      "path": "media/text/DigitNames.txt",
+      "basename": "DigitNames.txt",
+      "url": "/pebl/media/text/DigitNames.txt"
+    },
+    {
+      "path": "media/text/Digits.txt",
+      "basename": "Digits.txt",
+      "url": "/pebl/media/text/Digits.txt"
+    },
+    {
+      "path": "media/text/Letters.txt",
+      "basename": "Letters.txt",
+      "url": "/pebl/media/text/Letters.txt"
+    },
+    {
+      "path": "media/text/Lowercase.txt",
+      "basename": "Lowercase.txt",
+      "url": "/pebl/media/text/Lowercase.txt"
+    },
+    {
+      "path": "media/text/LowercaseConsonants.txt",
+      "basename": "LowercaseConsonants.txt",
+      "url": "/pebl/media/text/LowercaseConsonants.txt"
+    },
+    {
+      "path": "media/text/LowercaseVowels.txt",
+      "basename": "LowercaseVowels.txt",
+      "url": "/pebl/media/text/LowercaseVowels.txt"
+    },
+    {
+      "path": "media/text/torontowordpool.txt",
+      "basename": "torontowordpool.txt",
+      "url": "/pebl/media/text/torontowordpool.txt"
+    },
+    {
+      "path": "media/text/Uppercase.txt",
+      "basename": "Uppercase.txt",
+      "url": "/pebl/media/text/Uppercase.txt"
+    },
+    {
+      "path": "media/text/UppercaseConsonants.txt",
+      "basename": "UppercaseConsonants.txt",
+      "url": "/pebl/media/text/UppercaseConsonants.txt"
+    },
+    {
+      "path": "media/text/UppercaseVowels.txt",
+      "basename": "UppercaseVowels.txt",
+      "url": "/pebl/media/text/UppercaseVowels.txt"
+    },
+    {
+      "path": "media/text/Vowels.txt",
+      "basename": "Vowels.txt",
+      "url": "/pebl/media/text/Vowels.txt"
+    }
+  ]
+}

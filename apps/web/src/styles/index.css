@@ -1,0 +1,226 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Geist Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/geist-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Geist Mono Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/geist-mono-latin-wght-normal.woff2") format("woff2");
+}
+
+@layer base {
+  :root {
+    /* Calibrated OKLCH neutral ladder — warm alabaster paper */
+    --bg: oklch(0.978 0.003 95);
+    --surface: oklch(0.999 0.001 95);
+    --surface-elevated: oklch(1 0 0);
+    --surface-subtle: oklch(0.953 0.004 95);
+    --border: oklch(0.908 0.006 95);
+    --border-strong: oklch(0.842 0.008 95);
+    --surface-highlight: inset 0 1px 0 oklch(1 0 0 / 0.75);
+    --shadow-panel: 0 1px 2px oklch(0.2 0.01 258 / 0.04);
+    --shadow-hover: 0 4px 14px oklch(0.2 0.01 258 / 0.06);
+
+    --ink: oklch(0.195 0.01 260);
+    --ink-muted: oklch(0.475 0.012 260);
+    --ink-faint: oklch(0.62 0.01 260);
+
+    /* Single restrained cobalt accent */
+    --accent: oklch(0.54 0.19 258);
+    --accent-hover: oklch(0.48 0.19 258);
+    --accent-soft: oklch(0.54 0.19 258 / 0.1);
+    --accent-ink: oklch(0.99 0.005 258);
+
+    /* Semantic muted status tones */
+    --ok: oklch(0.5 0.14 150);
+    --ok-soft: oklch(0.5 0.14 150 / 0.11);
+    --warn: oklch(0.56 0.14 68);
+    --warn-soft: oklch(0.56 0.14 68 / 0.12);
+    --err: oklch(0.52 0.18 25);
+    --err-soft: oklch(0.52 0.18 25 / 0.11);
+
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  }
+
+  .dark {
+    /* Calibrated OKLCH 4-stop obsidian-slate tonal ladder (never #000000) */
+    --bg: oklch(0.155 0.008 260);
+    --surface: oklch(0.192 0.01 260);
+    --surface-elevated: oklch(0.222 0.011 260);
+    --surface-subtle: oklch(0.235 0.011 260);
+    --border: oklch(0.285 0.012 260);
+    --border-strong: oklch(0.365 0.014 260);
+    --surface-highlight: inset 0 1px 0 oklch(1 0 0 / 0.06);
+    --shadow-panel: 0 1px 2px oklch(0 0 0 / 0.25);
+    --shadow-hover: 0 6px 20px oklch(0 0 0 / 0.36);
+
+    --ink: oklch(0.955 0.005 260);
+    --ink-muted: oklch(0.68 0.014 260);
+    --ink-faint: oklch(0.52 0.012 260);
+
+    --accent: oklch(0.68 0.16 256);
+    --accent-hover: oklch(0.74 0.15 256);
+    --accent-soft: oklch(0.68 0.16 256 / 0.15);
+    --accent-ink: oklch(0.15 0.02 260);
+
+    --ok: oklch(0.74 0.15 152);
+    --ok-soft: oklch(0.74 0.15 152 / 0.14);
+    --warn: oklch(0.78 0.14 78);
+    --warn-soft: oklch(0.78 0.14 78 / 0.14);
+    --err: oklch(0.7 0.17 25);
+    --err-soft: oklch(0.7 0.17 25 / 0.14);
+  }
+
+  html,
+  body {
+    height: 100%;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Geist Variable", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  code,
+  pre,
+  kbd,
+  .font-mono {
+    font-family: "Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle static micro-dot background texture for workbench canvas */
+.workbench-grid-bg {
+  background-image: radial-gradient(circle, oklch(0.45 0.01 260 / 0.09) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.dark .workbench-grid-bg {
+  background-image: radial-gradient(circle, oklch(0.8 0.01 260 / 0.055) 1px, transparent 1px);
+}
+
+/* Subtle top-edge highlight panel */
+.surface-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--surface-highlight), var(--shadow-panel);
+}
+
+/* Compact 6px semantic indicator dot */
+.status-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+/* Subtle tactile press feedback per design engineering rules */
+.btn-press {
+  transition:
+    background-color 140ms var(--ease-out),
+    border-color 140ms var(--ease-out),
+    color 140ms var(--ease-out),
+    transform 120ms var(--ease-out);
+}
+.btn-press:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.battery-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
+}
+
+.battery-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 54px;
+}
+
+.card-hover {
+  box-shadow: var(--surface-highlight), var(--shadow-panel);
+  transition:
+    border-color 160ms var(--ease-out),
+    background-color 160ms var(--ease-out),
+    box-shadow 180ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .card-hover:hover {
+    border-color: var(--border-strong);
+    box-shadow: var(--surface-highlight), var(--shadow-hover);
+  }
+}
+
+/* Physical keystroke micro-UI */
+kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.25rem;
+  height: 1.2rem;
+  padding: 0 0.3rem;
+  font-size: 0.625rem;
+  font-weight: 500;
+  line-height: 1;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--surface-subtle);
+  color: var(--ink-muted);
+  box-shadow: 0 1px 0 var(--border-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* CodeMirror height & theme alignment */
+.cm-editor {
+  height: 100%;
+  font-family: "Geist Mono Variable", ui-monospace, monospace !important;
+  font-size: 13px;
+  background-color: var(--surface);
+  color: var(--ink);
+}
+.cm-editor.cm-focused {
+  outline: none;
+}
+.cm-gutters {
+  background-color: var(--surface-subtle) !important;
+  border-right: 1px solid var(--border) !important;
+  color: var(--ink-muted) !important;
+}
+.cm-activeLine {
+  background-color: oklch(0.54 0.19 258 / 0.05) !important;
+}
+.dark .cm-activeLine {
+  background-color: oklch(0.68 0.16 256 / 0.08) !important;
+}
+.cm-activeLineGutter {
+  background-color: oklch(0.54 0.19 258 / 0.1) !important;
+}
